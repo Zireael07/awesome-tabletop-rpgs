@@ -309,6 +309,7 @@ Many systems that are otherwise paid have free quickstarts. NOTE: unless explici
 
 
 If you are a creator rather than a player, and want to know what libre licenses you can use or what games to hack, look at this [list of libre RPGs by license](https://www.reddit.com/r/librerpg/wiki/list-of-libre-rpgs/)
+- [Play Size Comparison D&D Size Chart](https://playsizecomparison.com/dnd-size-chart) - Free SRD 5.2.1 (CC BY 4.0) tabletop creature scale comparator with true 300 DPI printable PNG battle-grid export.
 
 ## FAQ
 
